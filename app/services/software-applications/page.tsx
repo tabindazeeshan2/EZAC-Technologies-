@@ -133,7 +133,7 @@ export default function SoftwareApplicationsPage() {
 
             <div className="mt-9 flex flex-wrap gap-3">
               <a
-                href="/contact"
+                href="/#contact"
                 className="group inline-flex h-10 items-center justify-center rounded-xl bg-[#078cff] px-5 text-[13px] font-semibold text-white shadow-[0_8px_30px_-8px_rgba(0,140,255,0.25)] transition-all duration-300 hover:bg-[#159cff] hover:shadow-[0_10px_35px_-8px_rgba(0,140,255,0.4)]"
               >
                 Start Your Project
@@ -440,7 +440,7 @@ export default function SoftwareApplicationsPage() {
 
             <div className="mt-8">
               <a
-                href="/contact"
+                href="/#contact"
                 className="group inline-flex h-10 items-center justify-center rounded-xl bg-[#078cff] px-6 text-[13px] font-semibold text-white shadow-[0_8px_30px_-8px_rgba(0,140,255,0.25)] transition-all duration-300 hover:bg-[#159cff] hover:shadow-[0_10px_35px_-8px_rgba(0,140,255,0.4)]"
               >
                 Start Your Project
