@@ -17,12 +17,12 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   alternates: {
-    canonical: '/',
+  canonical: '/',
   },
-
   title: {
     default: 'EZAC Technologies | Building Smart Digital Solutions',
     template: '%s | EZAC Technologies',
+    
   },
 
   description:
@@ -37,9 +37,9 @@ export const metadata: Metadata = {
     siteName: 'EZAC Technologies',
     images: [
       {
-        url: '/ezac-logo1.png',
-        width: 1244,
-        height: 1244,
+        url: '/ezac-logo.jpeg',
+        width: 1254,
+        height: 1254,
         alt: 'EZAC Technologies',
       },
     ],
@@ -50,17 +50,9 @@ export const metadata: Metadata = {
     title: 'EZAC Technologies | Building Smart Digital Solutions',
     description:
       'EZAC Technologies builds modern websites, mobile applications, custom software and AI-powered business automation solutions.',
-    images: ['/ezac-logo1.png'],
+    images: ['/ezac-logo.jpeg'],
   },
 
-  icons: {
-    icon: [
-      { url: '/ezac-logo.png', type: 'image/png' },
-    ],
-    apple: [
-      { url: '/ezac-logo1.png', type: 'image/png' },
-    ],
-  },
 }
 
 export const viewport: Viewport = {

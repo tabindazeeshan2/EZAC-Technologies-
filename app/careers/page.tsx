@@ -19,8 +19,117 @@ import {
 } from 'lucide-react'
 
 const jobs = [
-    
-   
+    {
+        id: 'android-developer',
+        title: 'Android Developer',
+        department: 'Mobile Development',
+        icon: Smartphone,
+        summary:
+            'Develop native Android applications from initial design and development through testing and Google Play deployment.',
+        skills: ['Kotlin / Java', 'Android Studio', 'REST APIs', 'Google Play Console'],
+        responsibilities: [
+            'Develop Android applications using Kotlin or Java and Android Studio.',
+            'Build interfaces using Jetpack Compose or XML layouts.',
+            'Integrate APIs, authentication, databases, notifications, and third-party services.',
+            'Test applications on emulators and physical devices and resolve performance issues.',
+            'Prepare signed APK/AAB builds and manage release versions.',
+            'Publish applications through Google Play Console and maintain production releases.',
+        ],
+        requirements: [
+            'Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field.',
+            'Practical knowledge of Kotlin or Java and the Android SDK.',
+            'Experience with Android Studio, Gradle, Git, and debugging.',
+            'Understanding of REST APIs, JSON, authentication, and local data storage.',
+            'Knowledge of application architecture, testing, and performance optimisation.',
+            'Ability to configure signing, prepare production builds, and deploy through Google Play Console.',
+            'Understanding of Play Store submission requirements and post-deployment troubleshooting.',
+        ],
+        preferred:
+            'Jetpack Compose, Firebase, automated testing, CI/CD, and previously published Android applications.',
+    },
+    {
+        id: 'ios-developer',
+        title: 'iOS Developer',
+        department: 'Mobile Development',
+        icon: Smartphone,
+        summary:
+            'Build, test, and publish iOS applications, managing the process from development to App Store release.',
+        skills: ['Swift', 'Xcode', 'SwiftUI / UIKit', 'App Store Connect'],
+        responsibilities: [
+            'Develop native iOS applications using Swift, Xcode, and SwiftUI or UIKit.',
+            'Build responsive interfaces and implement application navigation and data persistence.',
+            'Integrate REST APIs, authentication, notifications, and third-party services.',
+            'Test applications using simulators and physical Apple devices.',
+            'Configure bundle identifiers, signing certificates, provisioning profiles, and release builds.',
+            'Manage TestFlight distribution, App Store Connect submissions, review feedback, and production updates.',
+        ],
+        requirements: [
+            'Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field.',
+            'Practical knowledge of Swift and native iOS development.',
+            'Experience with Xcode, Git, debugging, and application lifecycle management.',
+            'Understanding of SwiftUI or UIKit, REST APIs, JSON, and data persistence.',
+            'Knowledge of signing certificates, provisioning profiles, and release configuration.',
+            'Ability to prepare production builds, configure TestFlight, and deploy through App Store Connect.',
+            'Understanding of App Store guidelines, testing, and post-release maintenance.',
+        ],
+        preferred:
+            'Firebase, Swift Package Manager, automated testing, CI/CD, and previously published iOS applications.',
+    },
+    {
+        id: 'flutter-developer',
+        title: 'Flutter Developer',
+        department: 'Mobile Development',
+        icon: Code2,
+        summary:
+            'Create cross-platform Android and iOS applications with consistent interfaces and reliable backend integrations.',
+        skills: ['Flutter', 'Dart', 'API Integration', 'Mobile Deployment'],
+        responsibilities: [
+            'Develop applications using Flutter and Dart.',
+            'Implement navigation, reusable widgets, and state management.',
+            'Integrate APIs, authentication, databases, and third-party services.',
+            'Test and optimise applications across Android and iOS devices.',
+            'Prepare signed Android releases and manage Google Play submissions.',
+            'Configure iOS builds, signing, TestFlight, and App Store submissions.',
+        ],
+        requirements: [
+            'Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field.',
+            'Knowledge of Flutter, Dart, and mobile application architecture.',
+            'Experience with state management, REST APIs, and Git.',
+            'Understanding of Android Studio, Xcode, and platform-specific configuration.',
+            'Ability to build, test, sign, and deploy applications to Google Play and the Apple App Store.',
+            'Knowledge of debugging, performance optimisation, and release workflows.',
+        ],
+        preferred:
+            'Firebase, mobile CI/CD, automated testing, and experience maintaining published applications.',
+    },
+    {
+        id: 'full-stack-developer',
+        title: 'Full-Stack Web Developer',
+        department: 'Software & Web Development',
+        icon: Code2,
+        summary:
+            'Build responsive websites, web applications, dashboards, and business platforms using modern frontend and backend technologies.',
+        skills: ['React', 'Next.js', 'TypeScript', 'Backend APIs'],
+        responsibilities: [
+            'Build interfaces using React, Next.js, TypeScript, and Tailwind CSS.',
+            'Develop backend services, authentication, APIs, and database integrations.',
+            'Integrate third-party platforms and business tools.',
+            'Write maintainable code and test application functionality and security.',
+            'Deploy applications using Vercel or suitable cloud and server environments.',
+            'Configure domains, DNS, SSL, environment variables, and production integrations.',
+        ],
+        requirements: [
+            'Bachelor’s degree in Computer Science, Software Engineering, Information Technology, or a related field.',
+            'Knowledge of JavaScript or TypeScript, React, and modern web development.',
+            'Experience with Next.js or a comparable web framework.',
+            'Understanding of backend development, REST APIs, and SQL or NoSQL databases.',
+            'Knowledge of Git, responsive design, debugging, and web security.',
+            'Ability to deploy production applications and troubleshoot hosting issues.',
+            'Understanding of domains, DNS, SSL certificates, and environment configuration.',
+        ],
+        preferred:
+            'Authentication systems, payment integrations, CI/CD, cloud hosting, and performance optimisation.',
+    },
     {
         id: 'ai-developer',
         title: 'AI & Automation Developer',
@@ -160,7 +269,33 @@ const jobs = [
         preferred:
             'Experience with HR management systems, recruitment platforms, performance management, and employee engagement initiatives.',
     },
-    
+    {
+        id: 'marketing-specialist',
+        title: 'Digital Marketing Specialist',
+        department: 'Marketing & Growth',
+        icon: TrendingUp,
+        summary:
+            'Plan and execute digital marketing activities to strengthen brand awareness, generate leads, and grow EZAC Technologies’ online presence.',
+        skills: ['SEO', 'Social Media', 'Content Marketing', 'Analytics'],
+        responsibilities: [
+            'Develop and implement digital marketing plans aligned with business goals.',
+            'Manage company social media accounts and prepare engaging content.',
+            'Conduct keyword research and implement on-page SEO improvements.',
+            'Write and coordinate website content, service pages, and marketing campaigns.',
+            'Monitor website traffic, engagement, and campaign performance.',
+            'Research competitors, identify marketing opportunities, and recommend improvements.',
+        ],
+        requirements: [
+            'Bachelor’s degree in Marketing, Business, Communications, or a related field.',
+            'Knowledge of digital marketing, social media management, and content creation.',
+            'Understanding of SEO, keyword research, and website optimisation.',
+            'Ability to write clear, professional marketing copy.',
+            'Familiarity with Google Analytics, Search Console, or similar reporting tools.',
+            'Strong communication, creativity, and analytical skills.',
+        ],
+        preferred:
+            'Experience with paid advertising, email marketing, Canva, marketing automation, and lead-generation campaigns.',
+    },
 ]
 
 const values = [
