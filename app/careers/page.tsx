@@ -18,9 +18,14 @@ import {
     TrendingUp,
 } from 'lucide-react'
 
-const jobs = [
+/*
+ * Set `open: true` to show a role on the careers page, `open: false` to
+ * close it. Closed roles stay here so they can be reopened later.
+ */
+const allJobs = [
     {
         id: 'android-developer',
+        open: false,
         title: 'Android Developer',
         department: 'Mobile Development',
         icon: Smartphone,
@@ -49,6 +54,7 @@ const jobs = [
     },
     {
         id: 'ios-developer',
+        open: false,
         title: 'iOS Developer',
         department: 'Mobile Development',
         icon: Smartphone,
@@ -77,6 +83,7 @@ const jobs = [
     },
     {
         id: 'flutter-developer',
+        open: false,
         title: 'Flutter Developer',
         department: 'Mobile Development',
         icon: Code2,
@@ -104,6 +111,7 @@ const jobs = [
     },
     {
         id: 'full-stack-developer',
+        open: false,
         title: 'Full-Stack Web Developer',
         department: 'Software & Web Development',
         icon: Code2,
@@ -132,6 +140,7 @@ const jobs = [
     },
     {
         id: 'ai-developer',
+        open: false,
         title: 'AI & Automation Developer',
         department: 'AI & Automation',
         icon: Bot,
@@ -160,6 +169,7 @@ const jobs = [
     },
     {
         id: 'backend-developer',
+        open: true,
         title: 'Backend Developer',
         department: 'Software Engineering',
         icon: Server,
@@ -188,6 +198,7 @@ const jobs = [
     },
     {
         id: 'ui-ux-designer',
+        open: false,
         title: 'UI/UX Designer',
         department: 'Digital Products',
         icon: Palette,
@@ -216,6 +227,7 @@ const jobs = [
     },
     {
         id: 'cloud-devops',
+        open: true,
         title: 'Cloud & DevOps Engineer',
         department: 'Cloud & Infrastructure',
         icon: Cloud,
@@ -244,6 +256,7 @@ const jobs = [
     },
     {
         id: 'hr-manager',
+        open: false,
         title: 'HR Manager',
         department: 'Human Resources',
         icon: Users,
@@ -271,6 +284,7 @@ const jobs = [
     },
     {
         id: 'marketing-specialist',
+        open: false,
         title: 'Digital Marketing Specialist',
         department: 'Marketing & Growth',
         icon: TrendingUp,
@@ -297,6 +311,8 @@ const jobs = [
             'Experience with paid advertising, email marketing, Canva, marketing automation, and lead-generation campaigns.',
     },
 ]
+
+const jobs = allJobs.filter((job) => job.open)
 
 const values = [
     {
@@ -477,7 +493,7 @@ export default function CareersPage() {
 
                         <div className="mt-6 inline-flex items-center gap-2.5 rounded-full border border-blue-400/15 bg-blue-500/[0.06] px-4 py-2 text-sm text-slate-300">
                             <BriefcaseBusiness className="size-4 text-blue-400" />
-                            {jobs.length} career roles
+                            {jobs.length} open {jobs.length === 1 ? 'role' : 'roles'}
                         </div>
                     </div>
 
