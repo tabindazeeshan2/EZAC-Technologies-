@@ -7,7 +7,7 @@
  *  "Selected Projects" section comes from this file.
  *
  *  Source: the EZAC project showcase posters supplied by EZAC
- *  (Post_16.1 … Post_25). All names, headlines, summaries and feature
+ *  (Post_16.1 … Post_28). All names, headlines, summaries and feature
  *  lists below are taken from the text on those posters. Nothing has
  *  been added beyond what the posters say.
  *
@@ -366,6 +366,137 @@ export const projects: Project[] = [
       alt: 'Manufacturing operations showcase: shift overview dashboard with line status, output chart and event log',
       width: 1600,
       height: 2000,
+    },
+  },
+  {
+    slug: 'construction-material-recovery-reuse',
+    name: 'Construction Material Recovery & Reuse Platform',
+    // Category assigned by EZAC web team — please confirm.
+    category: 'Software & Applications',
+    label: 'Client Project Showcase',
+    headline:
+      'ReBuild · Surplus Marketplace, AI Material Matching, Project Planning & Impact Tracking',
+    summary:
+      'ReBuild is a surplus marketplace with AI material matching, project planning and impact tracking for construction materials.',
+    tagline: 'From Surplus to Supply — Less Waste, Lower Costs, Smarter Builds',
+    features: [
+      {
+        title: 'Material Marketplace',
+        description:
+          'List and discover surplus bricks, timber, steel, tiles and fixtures.',
+      },
+      {
+        title: 'AI Matching',
+        description:
+          'Match available materials to project specs, quantity and timing.',
+      },
+      {
+        title: 'Project Planning',
+        description:
+          'Track required materials, reserved stock and cost savings.',
+      },
+      {
+        title: 'Impact Analytics',
+        description:
+          'Measure waste diverted, CO₂e avoided and reuse rates.',
+      },
+    ],
+    technologies: [], // TODO
+    cover: {
+      src: '/work/construction-material-recovery-reuse/cover.webp',
+      alt: 'ReBuild dashboard with available materials, material reuse over time and inventory by category',
+    },
+    poster: {
+      src: '/work/construction-material-recovery-reuse/poster.webp',
+      alt: 'Construction Material Recovery & Reuse Platform showcase: ReBuild dashboard with reuse trends, inventory breakdown, top reuse projects and upcoming pickups',
+      width: 1600,
+      height: 2000,
+    },
+  },
+  {
+    slug: 'autonomous-software-testing',
+    name: 'AI-Powered Autonomous Software Testing Platform',
+    // Category assigned by EZAC web team — please confirm.
+    category: 'AI & Automation',
+    label: 'Client Project Showcase',
+    headline:
+      'Autonomous QA · AI Agents, Live Testing, Bug Investigation & Quality Reports',
+    summary:
+      'Autonomous QA brings AI agents, live testing, bug investigation and quality reports into one platform.',
+    tagline: 'From Release to Reliable — Smarter, Faster Software Testing',
+    features: [
+      {
+        title: 'Autonomous Testing',
+        description:
+          'Agents explore apps, test forms and replay real user journeys.',
+      },
+      {
+        title: 'Live Monitoring',
+        description:
+          'Watch every test run with agent activity, logs and events.',
+      },
+      {
+        title: 'Bug Investigation',
+        description:
+          'AI root-cause analysis with evidence and suggested fixes.',
+      },
+      {
+        title: 'Quality Reports',
+        description:
+          'Visual regression, risk scores and executive-ready reports.',
+      },
+    ],
+    technologies: [], // TODO
+    cover: {
+      src: '/work/autonomous-software-testing/cover.webp',
+      alt: 'Autonomous QA overview with testing KPIs and daily testing activity chart',
+    },
+    poster: {
+      src: '/work/autonomous-software-testing/poster.webp',
+      alt: 'Autonomous Software Testing Platform showcase: QA overview with test results, quality trends, testing sessions and AI agent activity',
+      width: 1600,
+      height: 2000,
+    },
+  },
+  {
+    slug: 'returns-recovery-platform',
+    name: 'AI-Powered Returns & Recovery Platform',
+    // Category assigned by EZAC web team — please confirm.
+    category: 'AI & Automation',
+    label: 'Client Project Showcase',
+    headline:
+      'Returns & Recovery · AI Inspection, Inventory Recovery, Reverse Logistics & Analytics',
+    summary:
+      'A returns platform combining AI inspection, inventory recovery, reverse logistics and analytics.',
+    tagline: 'From Returned to Recovered — Smarter Returns, Higher Value',
+    features: [
+      {
+        title: 'AI Product Inspection',
+        description: 'Computer vision grades condition and flags damage.',
+      },
+      {
+        title: 'Returns Management',
+        description: 'Approval workflows, refunds and full audit trail.',
+      },
+      {
+        title: 'Inventory Recovery',
+        description: 'Restock, refurbish, resell or recycle every item.',
+      },
+      {
+        title: 'Return Intelligence',
+        description: 'Defect patterns, cost insights and executive reports.',
+      },
+    ],
+    technologies: [], // TODO
+    cover: {
+      src: '/work/returns-recovery-platform/cover.webp',
+      alt: 'Returns overview dashboard with return KPIs, return rate trend and product condition',
+    },
+    poster: {
+      src: '/work/returns-recovery-platform/poster.webp',
+      alt: 'Returns & Recovery Platform showcase: returns dashboard with AI inspection activity, inventory recovery and recent return requests',
+      width: 1121,
+      height: 1403,
     },
   },
 ]
