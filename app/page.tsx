@@ -6,6 +6,7 @@ import { CTA } from '@/components/cta'
 import { Contact } from '@/components/contact'
 import { SelectedProjects } from '@/components/selected-projects'
 import { PricingCatalogueCta } from '@/components/pricing-catalogue-cta'
+import { Achievements } from '@/components/achievements'
 
 export default function HomePage() {
   return (
@@ -14,6 +15,7 @@ export default function HomePage() {
         <Hero />
         <Services />
         <SelectedProjects />
+        <Achievements />
         <WhyEzac />
         <About />
         <PricingCatalogueCta />
